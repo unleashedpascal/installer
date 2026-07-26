@@ -38,34 +38,34 @@ object MainForm: TMainForm
       Left = 1
       Height = 488
       Top = 1
-      Width = 603
+      Width = 658
       Align = alClient
       BevelOuter = bvNone
       ClientHeight = 488
-      ClientWidth = 603
+      ClientWidth = 658
       TabOrder = 0
       object GroupBoxUnleashed: TGroupBox
         Left = 10
         Height = 125
         Top = 353
-        Width = 583
+        Width = 638
         Align = alTop
         AutoSize = True
         BorderSpacing.Around = 10
         Caption = 'Unleashed Compiler'
         ClientHeight = 105
-        ClientWidth = 579
+        ClientWidth = 634
         TabOrder = 0
         object PanelUnleashedBody: TPanel
           Left = 5
           Height = 95
           Top = 5
-          Width = 569
+          Width = 624
           Align = alClient
           BorderSpacing.Around = 5
           BevelOuter = bvNone
           ClientHeight = 95
-          ClientWidth = 569
+          ClientWidth = 624
           TabOrder = 0
           object Panel1: TPanel
             Left = 0
@@ -81,23 +81,23 @@ object MainForm: TMainForm
             Left = 0
             Height = 33
             Top = 29
-            Width = 569
+            Width = 624
             Align = alTop
             AutoSize = True
             BevelOuter = bvNone
             ClientHeight = 33
-            ClientWidth = 569
+            ClientWidth = 624
             TabOrder = 1
             object Panel13: TPanel
               Left = 0
               Height = 33
               Top = 0
-              Width = 569
+              Width = 624
               Align = alTop
               AutoSize = True
               BevelOuter = bvNone
               ClientHeight = 33
-              ClientWidth = 569
+              ClientWidth = 624
               TabOrder = 0
               object EditUnleashedHash: TEdit
                 Left = 65
@@ -140,12 +140,12 @@ object MainForm: TMainForm
             Left = 0
             Height = 33
             Top = 62
-            Width = 569
+            Width = 624
             Align = alTop
             AutoSize = True
             BevelOuter = bvNone
             ClientHeight = 33
-            ClientWidth = 569
+            ClientWidth = 624
             TabOrder = 2
             object LabelUnleashedBranch: TLabel
               Left = 5
@@ -174,7 +174,7 @@ object MainForm: TMainForm
             Left = 5
             Height = 19
             Top = 5
-            Width = 559
+            Width = 614
             Align = alTop
             BorderSpacing.Around = 5
             Caption = 'Install Unleashed Compiler'
@@ -189,42 +189,42 @@ object MainForm: TMainForm
         Left = 10
         Height = 249
         Top = 94
-        Width = 583
+        Width = 638
         Align = alTop
         AutoSize = True
         BorderSpacing.Around = 10
         Caption = 'Unleashed IDE'
         ClientHeight = 229
-        ClientWidth = 579
+        ClientWidth = 634
         TabOrder = 1
         object PanelLazarusBody: TPanel
           Left = 5
           Height = 195
           Top = 29
-          Width = 569
+          Width = 624
           Align = alClient
           BorderSpacing.Around = 5
           BevelOuter = bvNone
           ClientHeight = 195
-          ClientWidth = 569
+          ClientWidth = 624
           TabOrder = 0
           object Panel14: TPanel
             Left = 5
             Height = 102
             Top = 88
-            Width = 559
+            Width = 614
             Align = alTop
             AutoSize = True
             BorderSpacing.Around = 5
             BevelOuter = bvNone
             ClientHeight = 102
-            ClientWidth = 559
+            ClientWidth = 614
             TabOrder = 0
             object CheckBoxDesktopShortcut: TCheckBox
               Left = 0
               Height = 19
               Top = 0
-              Width = 559
+              Width = 614
               Align = alTop
               Caption = 'Create desktop (or in your home on Linux) shortcut to the IDE'
               Checked = True
@@ -236,7 +236,7 @@ object MainForm: TMainForm
               Left = 0
               Height = 19
               Top = 19
-              Width = 559
+              Width = 614
               Align = alTop
               Caption = 'Keep a "Launch IDE" shortcut in the install folder too'
               Checked = True
@@ -248,7 +248,7 @@ object MainForm: TMainForm
               Left = 0
               Height = 19
               Top = 38
-              Width = 559
+              Width = 614
               Align = alTop
               Caption = 'Launch IDE when install finishes'
               Checked = True
@@ -259,7 +259,7 @@ object MainForm: TMainForm
               Left = 0
               Height = 40
               Top = 62
-              Width = 559
+              Width = 614
               Align = alTop
               BorderSpacing.Top = 5
               Visible = False
@@ -270,22 +270,22 @@ object MainForm: TMainForm
             Left = 0
             Height = 50
             Top = 33
-            Width = 569
+            Width = 624
             Align = alTop
             BevelOuter = bvNone
             ClientHeight = 50
-            ClientWidth = 569
+            ClientWidth = 624
             TabOrder = 1
             object Panel17: TPanel
               Left = 0
               Height = 33
               Top = 0
-              Width = 569
+              Width = 624
               Align = alTop
               AutoSize = True
               BevelOuter = bvNone
               ClientHeight = 33
-              ClientWidth = 569
+              ClientWidth = 624
               TabOrder = 0
               object ComboBoxLazarusBranch: TComboBox
                 Left = 65
@@ -315,12 +315,12 @@ object MainForm: TMainForm
             Left = 0
             Height = 33
             Top = 0
-            Width = 569
+            Width = 624
             Align = alTop
             AutoSize = True
             BevelOuter = bvNone
             ClientHeight = 33
-            ClientWidth = 569
+            ClientWidth = 624
             TabOrder = 2
             object LabelLazarusHash: TLabel
               Left = 5
@@ -364,7 +364,7 @@ object MainForm: TMainForm
           Left = 5
           Height = 19
           Top = 5
-          Width = 569
+          Width = 624
           Align = alTop
           BorderSpacing.Around = 5
           Caption = 'Install Unleashed IDE'
@@ -378,37 +378,37 @@ object MainForm: TMainForm
         Left = 10
         Height = 74
         Top = 10
-        Width = 583
+        Width = 638
         Align = alTop
         AutoSize = True
         BorderSpacing.Around = 10
         Caption = 'Install directory'
         ClientHeight = 54
-        ClientWidth = 579
+        ClientWidth = 634
         TabOrder = 2
         object PanelTargetContent: TPanel
           Left = 5
           Height = 44
           Top = 5
-          Width = 569
+          Width = 624
           Align = alClient
           BorderSpacing.Around = 5
           BevelOuter = bvNone
           ClientHeight = 44
-          ClientWidth = 569
+          ClientWidth = 624
           TabOrder = 0
           object PanelTargetEdit: TPanel
             Left = 0
             Height = 24
             Top = 0
-            Width = 569
+            Width = 624
             Align = alTop
             BevelOuter = bvNone
             ClientHeight = 24
-            ClientWidth = 569
+            ClientWidth = 624
             TabOrder = 0
             object ButtonBrowse: TButton
-              Left = 479
+              Left = 534
               Height = 24
               Top = 0
               Width = 80
@@ -422,7 +422,7 @@ object MainForm: TMainForm
               Left = 0
               Height = 24
               Top = 0
-              Width = 469
+              Width = 524
               Align = alClient
               BorderSpacing.Right = 10
               TabOrder = 1
@@ -433,7 +433,7 @@ object MainForm: TMainForm
             Left = 0
             Height = 15
             Top = 29
-            Width = 569
+            Width = 624
             Align = alTop
             BorderSpacing.Top = 5
             Caption = 'New installation'
@@ -445,32 +445,32 @@ object MainForm: TMainForm
       end
     end
     object Panel4: TPanel
-      Left = 604
+      Left = 659
       Height = 488
       Top = 1
-      Width = 313
+      Width = 258
       Align = alRight
       BevelOuter = bvNone
       ClientHeight = 488
-      ClientWidth = 313
+      ClientWidth = 258
       TabOrder = 1
       object Panel6: TPanel
         Left = 10
         Height = 160
-        Top = 104
-        Width = 293
+        Top = 165
+        Width = 238
         Align = alTop
         AutoSize = True
         BorderSpacing.Around = 10
         BevelOuter = bvNone
         ClientHeight = 160
-        ClientWidth = 293
+        ClientWidth = 238
         TabOrder = 0
         object LabelLazarusAddons: TLabel
           Left = 5
           Height = 15
           Top = 5
-          Width = 283
+          Width = 228
           Align = alTop
           BorderSpacing.Around = 5
           Caption = 'IDE Addons:'
@@ -481,7 +481,7 @@ object MainForm: TMainForm
           Left = 0
           Height = 19
           Top = 25
-          Width = 293
+          Width = 238
           Align = alTop
           Caption = 'Minimap (source editor side panel)'
           Checked = True
@@ -493,7 +493,7 @@ object MainForm: TMainForm
           Left = 0
           Height = 19
           Top = 44
-          Width = 293
+          Width = 238
           Align = alTop
           Caption = 'CPU-View (debugger plugin)'
           Checked = True
@@ -506,7 +506,7 @@ object MainForm: TMainForm
           Left = 18
           Height = 15
           Top = 63
-          Width = 275
+          Width = 220
           Align = alTop
           BorderSpacing.Left = 18
           Caption = 'GitHub: CPUView by @AlexanderBagel'
@@ -519,7 +519,7 @@ object MainForm: TMainForm
           Left = 0
           Height = 19
           Top = 78
-          Width = 293
+          Width = 238
           Align = alTop
           Caption = 'MetaDarkStyle (dark IDE theme)'
           TabOrder = 3
@@ -530,7 +530,7 @@ object MainForm: TMainForm
           Left = 18
           Height = 15
           Top = 97
-          Width = 275
+          Width = 220
           Align = alTop
           BorderSpacing.Left = 18
           Caption = 'GitHub: metadarkstyle by @zamtmn'
@@ -543,7 +543,7 @@ object MainForm: TMainForm
           Left = 0
           Height = 19
           Top = 112
-          Width = 293
+          Width = 238
           Align = alTop
           Caption = 'Toggle Display Affinity (Windows-only)'
           TabOrder = 1
@@ -553,7 +553,7 @@ object MainForm: TMainForm
           Left = 0
           Height = 19
           Top = 131
-          Width = 293
+          Width = 238
           Align = alTop
           Caption = 'Help files (CHM documentation, ~31 MB)'
           Checked = True
@@ -565,176 +565,37 @@ object MainForm: TMainForm
           Left = 0
           Height = 10
           Top = 150
-          Width = 293
+          Width = 238
           Align = alTop
           Shape = bsBottomLine
         end
       end
       object Panel7: TPanel
-        Left = 10
-        Height = 84
-        Top = 10
-        Width = 293
+        Left = 5
+        Height = 150
+        Top = 5
+        Width = 248
         Align = alTop
-        AutoSize = True
-        BorderSpacing.Around = 10
+        BorderSpacing.Around = 5
         BevelOuter = bvNone
-        ClientHeight = 84
-        ClientWidth = 293
+        ClientHeight = 150
+        ClientWidth = 248
         TabOrder = 1
         object ImageLogo: TImage
-          Left = 5
-          Height = 64
-          Top = 5
-          Width = 283
+          Left = 0
+          Height = 140
+          Top = 0
+          Width = 248
+          AntialiasingMode = amOn
           Align = alClient
-          BorderSpacing.Around = 5
           Center = True
-          Picture.Data = {
-            1754506F727461626C654E6574776F726B47726170686963E810000089504E47
-            0D0A1A0A0000000D4948445200000099000000400806000000096DD55D000000
-            017352474200AECE1CE900000006624B474400FF00FF00FFA0BDA79300000009
-            7048597300000DD700000DD70142289B780000107B4944415478DAED9D699415
-            C51580BF59085B024AD81C40C41191551D515C404D40340A2E4471C128C63547
-            623C268A28513146440946D904C5B81B349A1304E316A3220C20280211901D64
-            07D911982D3FEAF679F5EA557757BF6D6674EE3975665E77755775D7ADBBDFDB
-            79D4405587AB81C9401BE020B00EA8A8792D35904E784E90CA6B9B80D1C019D5
-            E501726AD6B0CAC327400F9F73AB0409270AF2E9D000680F1C23FF1F06D4126A
-            B803D80D2C0796007B338D643766E1453D6390F86B81DAC6B10AA0546B25DADF
-            43C001A01C2803F60BDBD899C1393702FA00BD808EF2BB9ECC619F2CD46A602E
-            F03AB03243F398071485F43928D4ED41ED9AB611C6580ECC02DE07DE01B6A4FB
-            212AB2D0F28D31B7A7E9BE5B80578033D3F83E0A81BF0952BBCEA31C781BE89A
-            01249BA58D331C18082CF399C732E0C214DF699920DB0021043F7824D3DBA7C0
-            6929BC875CE0DE88C86543B63140DD3422D95BDAFD1F9563F9C02DC046CB1C4A
-            D2F84E3703770A05AF41326D914708C244817AC0D434CE631E70449A906CA276
-            DF378D73F581FB45A67299D73E618723805B81EB809B8021C0249977A9E5BAB5
-            C0F9354816DF5E03F21C9FBF36F06106E6F035D0340D4876A776CF6D96770950
-            003C2F9BCC3697F9C2FE5C28EC8F818B809781EF8CFBDC5F8364F1ED2F49508A
-            74B7193E4811057A19F7BC22A06F37A1465EDFBDC25693B5223406461A2CF88E
-            1A248B679DA7873CFB455998C7E01491ACB668D7DEFD960B9B0C922D7F27C8D6
-            D9410E6D2F36B70BE47DF401BA8BC9C3834BB5F10F8A59A406C9A47D1CF0DC75
-            C40411E57EA5012CC9AFED32162C0A9C240A8D79CFD72388033628025E155B99
-            79EF61727CBF881D8B8005469F4572FD24E001D1680F0BB29385B92896888693
-            0ADC2D8BA32359A380FE53C48C505B90A1B6BCD4DAC071403FA089E3D81D80C5
-            96E383C4B61406EB8187654EDFC83B3B5676F7DD22C3B8C8552323BCAF3CE03E
-            D176FD90E9DF22B86F4E623D8E1679F138E01CE0624D831C0F1403A3845DBA42
-            29F08120DE9BC67A87EEC4C919B0FD8451B2271D84D3E71C29C91F7C36D74A87
-            6B8B81C303E6D15984F1B0FB2C88F06E0E97C572A5925DD2B01E8D8532858D77
-            005803AC1063B45FBFC5C0B9D51DC93C7962BAC3FC5FB45CFB73471B910BB5EC
-            EB8810050EF76A017CE578BF4328E7793AE19F86BDED4360A8281F4D2D0A440B
-            E006318B9459B4EB82EA8E64AE82FB1CCB75E31DAE8BE26EFBCCE17E6176A666
-            01967C5BBB2A03EB72AAB0BA6B4228B8DF5A1CB21886EFABEE48D6D861FE4B2C
-            D7AD09B9665B4497CA608779DC12A284CCCE8079265B501820361CC8A77AC336
-            1138839EC36479AD812343EE3B4554755798E9D0A775C0B931C0293EE75E05CE
-            D258CF0A510882201FE5623B5316FA31A12AAED04034D023850DAE043E0F7827
-            2B84A54EB72842B3AB3B92616A3116A865315886C10711E7501C8244E01F4ED3
-            0FB8DEE7DC3322275DA91DBB4704701B7442B98BFA8BF63E4A10D215C1DAA19C
-            FCAD50C107A5A2DDB693631F00DFFA5C3B1FB80D78D6383EAABAB34B4F750EBA
-            D75AA3FF9F1C9EB95D96364803EC4EEE0A59AC1C838D2EF1B1DE1F25EBA46B81
-            97A738B73CB1D30D104DF11847CFC161DA339501B5AA3B25EBE46094DC6EFC6E
-            E94019BFCED2FC8702CD2DC7DF15C5E34C838D4EB0D8356F126AE179010E8871
-            F4FD24E7D45D286B21CABBB054EEDD48DA1C0756ED3DD326A0C405C97E2A5A47
-            54D8280276266190439F65969D1604ABC84E0C7D339FF9AF15F65806FCC63837
-            D958CC7186165C21668D6410AC03CAC0BC16653CDE96E473F530142C271346B2
-            6D6486D9E565B8B978EE32AE0BB3AD7D91252AF6679FF17B69AC548F6DFBCA60
-            65932DD73E9822EB36A10BCA213E1165C91F264A4810DB1CADCDE789EA866479
-            42B68BE4415C7D889D23DAB4E66501C1F2C5D86B8EADC78BF537CEBDA29D1B6B
-            B9F6B310D1E144FC73054CE8239B2D288CE93A12E3F6EAA1ACFD5EBF73AB3292
-            ED42C5F06F4305DA95937CF0A00973AB0092F5F119FB0443B3D4CF8D90E3D762
-            8F38290A10C49F15D61516E19AE768A8F6DA6AE00D5420C23AE3DCE71EC5ABAA
-            827F031FF29D0C4BAA8A70A18F1964BEF6DB0C255F27669231966B5F934535A1
-            48A8636B91EFF687CC6B9220711854886DF04BA0A128607AC0C37211672AAA32
-            254B479BEA33761825FB3C0B48B6D432EE1D063B354D33B7131FEFAF375B6EC3
-            99C4C2B2773A50B11B708FD39B2906DECE1A9BF4021B37628977FB3E22D957F8
-            FBDEC264B2F959A0D2B6713B697D0AB1BBC76CD7D952F13A121F2BF682830561
-            A7C37B9D003C427C98FB09C266830212BE77483683E0D8FA8F1DE48C4CC2A9D8
-            338C74A1FD9408CF3BDA227C9B0819C602873B8CF316B1583A3D7D6E86780312
-            847D9D2C87C11421A551E1BB2CCB39FB44387E846037CAD690FB1464789E4709
-            9529D76C76DB64C13C88926D35D7F83D84448FC5F280EBEB12ECBC07D823F638
-            4FB3DC2C76BE0A9407A550FA3D2586E4C894ECEF1978D1E9A4642B505934AE91
-            B2931CEE5927834896234D0FAB360DC65128999EC7D0087B7ADCCF02E6D38FE8
-            511F3350CEF22B34CFC5303FFB990B252BAB04ED6BAD2C4209B1D20425F202F7
-            0A25D82C42FAD288F75EE1D0A72DB03043CF56211A99EE4531C38A3646A4E01E
-            0CC09E647212F05F070BBD1FBC60599FA1DA3D1F0A330A8641792520D9478EAA
-            7432F0A5439FA28848D616E522CA315AAEF6FFF3C442824E31643033DFE11B11
-            375CF22475ADD12F30F2FC001939CC97BBD3F2CEAE8C6A79AE8A4896C9313F73
-            34963E1FE19EFD51612E41F0B2F67F1BE35C7D541CD65E8DDA7D41784A1F227F
-            15CBFF7E2970678BF6BAC8C7006B525A9DED2D4BF585E7565124CBA4837A0BF6
-            EC2513C9A264EA5CE2D04717BE9BF9981D4C6AEE02BABCD534400E7CD647D6DC
-            61B0E9B388CF802AFFBE2259A6C79C1672BE0EEE49B93D44E6098235C08600F6
-            882CAE0EEF388E7F3131EFC88E807E27A332BC4CE17C81216B4D470576AE0A41
-            DCC85423A83D5D09DAE5C40C23593787E72E09D1CA1016F73F877B8D35AE7BC2
-            D2679685FA6C70D43087C9359FE06650D5A131CADD5421B2A007C769C7DB651A
-            C9265402928DCF02B55CE0F0ECFB805FFB50FC6388AF1DE66A6600789C70AB3F
-            B81949BD48D8E351C18B2EFD1F0E988F1E51FB576393B4C22D7C3D32923D5509
-            48363A0B48764D045BD45A91691E40197CDF263CEC3B28256F884FDF4946BF36
-            24E633FAB595A88856D767BAC6A0669E5B69B7C6BABDFCD48328DFE926E06683
-            EDF74807928DAF04241B950524CB45F92933EDA8EF6919FB5AFC1376CD6226AF
-            45186B4384BEFB51C5563CB8D598C73D3E62C50091596F150561507545B247B3
-            A46014C92ECD1482BDE8336E87806BFE65F43D9EE4E3E9C2DA2C4D11C821B13C
-            8297ACAB53D362946BCE46119346B271958064D98C03BB29430BB810FF622C61
-            42FDA546FF9732B8117424694E62F0E102549DDA7DC447F0AEF691379342B2B1
-            958064C3B26C32B933CD0BB7887047FBD880EBB7139F80DC0AE5A4CE04922D36
-            CC1A5D50B995DEF9D99ADC76A1D8F38E159974078E99F65511C98656826DEE72
-            ECF5BA92099674A947166646994BBCCBE8F719A466A6F07E8298333C0DBBD040
-            C2E5726E48BAB4CB3195806443A81C6881AA8B569AC4426D40255744813013C8
-            34E0479AA2F2690A88B407E552B32513DF6E995B33549897A7247C820A4828D7
-            D8682DD7075D2A24D3ABA8F785ECA23922E4DD9181C59C1332E6002A175AA1AA
-            D1CC0D11BAB78A7C7295860C51A08F2365F41CE5AD0D561625B0B1AE86ACE3B0
-            27A9F879345E24B162CF3A6A206D5017954EE61530E98672233549D3FD5DACF4
-            B388454B9C17C1765621363D137E447C9E810BB75A487C7E44710D6A541FE86C
-            A1127ECAC0D549282ADD1CB46A170B424B54A48977CD43354B57BD605804A429
-            466599BFEED0F790CF7805C07BC47FCD25ECE316B922DE7876B3C29A65AB5E90
-            8F5B6952BDAD71E8B3DB3256771F73C80154A8FD0DA8880DD35FFB470723730D
-            547128D0CC06E96AA53E63F575D06C3DAF4B27412A5D8B8E14FE9323BCD60BA2
-            D353F4EBA1C23D7245E83B28C73A88C6B59AF88268EDE5FCB7C46291BC4FF8ED
-            C01E958918F61A120B54D4D3ADB6121F8785A8CD4DE5BEEBF12FCAD60515E69C
-            83CAC39C497C30642B11DE4B898FA96A22E740851D978921D2AF3A6309B150ED
-            228D2AEC46652145A9D858840A56FC491A91B710FFCF24B6417D28A23DF02BED
-            B9916BF28DE7DE8BF2C5CE893A09EFB32F66A0E019DA829F28C7F42C1AD3C7B6
-            9AC4A80D2FE339A8726171C06E7AC3D25F0F67B17906EA63FF18D72C63077A6A
-            BCF96DC741DA35DE62DF1830C7F506C2D9AA680FC7FDE30E3D48AF75FF16C771
-            C36C705B48AE84581CDFCDC1DF45906BE9DF97C4F8273F08723D44FDB2465FED
-            FF5FF808D1176854D1DB3CDD50A9F5D986A6A88F4AB87EFC6ABA08F65BD334FE
-            F50E7D3A12FCB9E977C56C332B552483F07CC31CE3FFBB1CC7A9E370CFEF44E0
-            EC2A0F5444A225BA90F85098AE167B95176FBF5E4481028DBC5F46EA456606CB
-            FCBCD6DBD2672A2A9CE73662C5E4EE8AC006670BD558940624EB8A0AD10E8265
-            A8D01E5D34D9219CA497D8E69236BEE63B52951C0B9281B274DF2F32584E0464
-            B6C15E12B3A14DE86399576FE233819A6848E6BDB481F2A2CB48FDBBEBF3092F
-            CAB290F85CC527859A1F8B7B69AA958268E3700CA70980D128A3AF9FFC7A4858
-            FA7091750F129FCF9912E4062059AE0392E569D42CCF9102FA9DDB2F645B6FE6
-            26384FDBE95E2EA0996B3857931FA7C94E5E2C2FF051124B18E41963360F7967
-            471AFD1B86F4DF1271B3E9B04F28E22F49EE1B4A1EB414BB9A8BEBEBDB742298
-            071334E14E178CF54FC374B52803EF6A9AD411C402D96C827F5089CCA0524EFA
-            82D72556DEF25E4118CF7FA823716F121DDC1F91985134CE41687611FCAFB008
-            FE7A0CBD5E06E0D414D6A9212AE6DEC53BE0D7A690D9120C4E942CC7D0D282E0
-            2994ABA3B6C8290D333CD79E9A02F1BE907FC4BC70B2D6EF3DE9AB23F65922B4
-            5E45F6A1DC51010A835D22A3B647A5B69526718FBEA8EF25B5C8369295FBB04B
-            1D696CC9B67B6467216A72AD1435C84D62ABD1DB2E0BABDC2FD44F77D09AE58A
-            3E16C5E17C623996F9B231CCCDB0DB1833AC96D708A3FFAC14367532B0021552
-            74B450CCA86CF434912BFB6713D11ED4C8A9AEB9E90ED4220BBBEC890ACE338B
-            A7D9D8E5D70EEC32AC708AF7E9C043A86F3DBE432C0C67BAA6C55E824A63D3CB
-            81EA957C7AA468273B27608E367679719AD865D006EE2DCFB38AE80196F5328D
-            60F9C47FB1A33B2AEA3147D47D0F6CF5F8BD32916345FD0D82A0C2212E2509DA
-            12AB1F514BA36A1E9C2E087F04B10AD26D50FE366FF7DBD857A6218758C974E4
-            7DA51BCA4444784F7EB716F1A1A3282905DAFBDF235AF72A315BCC23BC8E6C5A
-            906CBAF6FB693113B4D684FD19247ED543478EC751DFBC0E92E19A8BDAAFEFA2
-            C750E95EBAD6661643F950E43DDDE8FA9220FD76D914FD840DF51404DB202FF6
-            5E940B6C37B184D55DA45EAE730CF18EE7AD160D77A050BCC6A8A27708355F9A
-            05C45E23ED1F543198807F6E9E5EF4566797676BC74786B04B5BFBADF49943B8
-            5B699AFCDE612827CD3496E98DEB7DCDC3565077A045BBCCB45BC9732D9DC80F
-            143C3BD4CDC07F50611EC70B727D842A8DB9D410F6676A544117861BC8AED559
-            D362FCBF35EE157A9B2A54A9BE454158A28D3553A3861E6C16FB4F4B8DECBF2A
-            5463B068957545EE7B4463299E8C3793C422251BB5672CD3C6F1FBDCA0FE7998
-            62ED194A040197C826DEF24345B2FF0366444335103352460000000049454E44
-            AE426082
-          }
+          Proportional = True
         end
         object Bevel1: TBevel
           Left = 0
           Height = 10
-          Top = 74
-          Width = 293
+          Top = 140
+          Width = 248
           Align = alBottom
           Shape = bsBottomLine
         end
@@ -742,20 +603,20 @@ object MainForm: TMainForm
       object Panel5: TPanel
         Left = 10
         Height = 130
-        Top = 274
-        Width = 293
+        Top = 335
+        Width = 238
         Align = alTop
         AutoSize = True
         BorderSpacing.Around = 10
         BevelOuter = bvNone
         ClientHeight = 130
-        ClientWidth = 293
+        ClientWidth = 238
         TabOrder = 2
         object LabelCross: TLabel
           Left = 5
           Height = 15
           Top = 5
-          Width = 283
+          Width = 228
           Align = alTop
           BorderSpacing.Around = 5
           Caption = 'FPC Cross Compilers:'
@@ -766,7 +627,7 @@ object MainForm: TMainForm
           Left = 0
           Height = 19
           Top = 25
-          Width = 293
+          Width = 238
           Align = alTop
           Caption = 'x86_64-win64'
           TabOrder = 0
@@ -776,7 +637,7 @@ object MainForm: TMainForm
           Left = 0
           Height = 19
           Top = 63
-          Width = 293
+          Width = 238
           Align = alTop
           Caption = 'x86_64-linux'
           TabOrder = 1
@@ -786,7 +647,7 @@ object MainForm: TMainForm
           Left = 0
           Height = 19
           Top = 44
-          Width = 293
+          Width = 238
           Align = alTop
           Caption = 'i386-win32'
           TabOrder = 2
@@ -796,7 +657,7 @@ object MainForm: TMainForm
           Left = 0
           Height = 19
           Top = 82
-          Width = 293
+          Width = 238
           Align = alTop
           Caption = 'i386-linux'
           TabOrder = 3
@@ -806,7 +667,7 @@ object MainForm: TMainForm
           Left = 0
           Height = 19
           Top = 101
-          Width = 293
+          Width = 238
           Align = alTop
           Caption = 'wasm32-wasip1'
           TabOrder = 4
@@ -816,7 +677,7 @@ object MainForm: TMainForm
           Left = 0
           Height = 10
           Top = 120
-          Width = 293
+          Width = 238
           Align = alTop
           Shape = bsBottomLine
         end
